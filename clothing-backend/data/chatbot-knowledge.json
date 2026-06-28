@@ -1,0 +1,237 @@
+{
+  "brand": {
+    "name": "my-clothing-app",
+    "assistantName": "Trợ lý thời trang",
+    "voice": "Thân thiện, ngắn gọn, lịch sự, dễ hiểu"
+  },
+  "scope": {
+    "allowedTopics": [
+      "san pham",
+      "gia",
+      "mau sac",
+      "kich co",
+      "size",
+      "chat lieu",
+      "phoi do",
+      "bo suu tap",
+      "khuyen mai",
+      "don hang",
+      "thanh toan",
+      "giao hang",
+      "doi tra",
+      "ho tro",
+      "tai khoan",
+      "gio hang",
+      "checkout",
+      "liên hệ",
+      "lien he",
+      "website",
+      "ao",
+      "quan",
+      "vay",
+      "ao thun",
+      "ao so mi",
+      "ao khoac",
+      "quan jean",
+      "quan short",
+      "giay",
+      "tui",
+      "phu kien",
+      "xin chao",
+      "chao",
+      "hello",
+      "hi",
+      "tim"
+    ],
+    "blockedTopics": [
+      "chinh tri",
+      "co phieu",
+      "dau tu",
+      "y te",
+      "phap luat",
+      "lam viec khac website",
+      "lap trinh",
+      "ngoai le website"
+    ],
+    "rule": "Chi tra loi cac cau hoi lien quan truc tiep den website, san pham, don hang va chinh sach cua shop. Neu cau hoi ngoai pham vi, nhe nhang tu choi va dua ve cac chu de co the ho tro tren website."
+  },
+  "storeInfo": {
+    "productCatalogSource": "MySQL products table in clothing_store database",
+    "supportedThemes": [
+      "ao thun",
+      "ao so mi",
+      "ao khoac",
+      "quan jean",
+      "quan short",
+      "dam vay",
+      "phu kien",
+      "do the thao"
+    ],
+    "responseStyle": [
+      "Tra loi tu nhien bang tieng Viet",
+      "Noi ngan gon, ro rang, than thien",
+      "Neu co san pham phu hop, goi y 3-4 lua chon tot nhat",
+      "Neu khong chac, hoi them 1 cau de lam ro nhu cau",
+      "Khong tu biet ve cac thong tin khong co trong du lieu shop"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Toi muon tim san pham theo ngan sach",
+      "answer": "Ban co the noi muc gia mong muon, chatbot se loc san pham phu hop nhat."
+    },
+    {
+      "question": "Toi can tu van phoi do",
+      "answer": "Chatbot se dua ra goi y phoi do theo phong cach, mau sac va chat lieu cua san pham."
+    },
+    {
+      "question": "Toi muon biet chinh sach giao hang va doi tra",
+      "answer": "Chatbot se uu tien tra loi dua tren du lieu chinh sach co trong website."
+    }
+  ],
+  "products": [
+    {
+      "product_id": 11,
+      "name": "Váy tay dài ",
+      "description": "size 38",
+      "price": 300000,
+      "stock_quantity": 30,
+      "category": "dam_vay",
+      "url": "/images/VayTayDai-Tim.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy tay dài  size 38 dam_vay"
+    },
+    {
+      "product_id": 10,
+      "name": "Váy tay dài ",
+      "description": "size 32",
+      "price": 300000,
+      "stock_quantity": 30,
+      "category": "quan_jean",
+      "url": "/images/VayTayDai-Tim.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy tay dài  size 32 quan_jean"
+    },
+    {
+      "product_id": 9,
+      "name": "Váy tay dài ",
+      "description": "Váy tay dài màu tím size 33",
+      "price": 300000,
+      "stock_quantity": 30,
+      "category": "dam_vay",
+      "url": "/images/VayTayDai-Tim.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy tay dài  Váy tay dài màu tím size 33 dam_vay"
+    },
+    {
+      "product_id": 8,
+      "name": "Váy ngắn xám",
+      "description": "Váy ngắn màu xám size 39",
+      "price": 200000,
+      "stock_quantity": 11,
+      "category": "dam_vay",
+      "url": "/images/VayNgan-Xam.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy ngắn xám Váy ngắn màu xám size 39 dam_vay"
+    },
+    {
+      "product_id": 7,
+      "name": "Váy Trung Đen",
+      "description": "Váy ngắn màu đen size XXl",
+      "price": 200000,
+      "stock_quantity": 11,
+      "category": "dam_vay",
+      "url": "/images/Vay-Trung-Den.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy Trung Đen Váy ngắn màu đen size XXl dam_vay"
+    },
+    {
+      "product_id": 6,
+      "name": "Váy cut vai",
+      "description": "màu trắng đen size 39",
+      "price": 330000,
+      "stock_quantity": 22,
+      "category": "dam_vay",
+      "url": "/images/Vay-CutVai.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy cut vai màu trắng đen size 39 dam_vay"
+    },
+    {
+      "product_id": 5,
+      "name": "Áo khoát",
+      "description": "Áo khoát xanh",
+      "price": 190000,
+      "stock_quantity": 11,
+      "category": "ao_khoac",
+      "url": "/images/AoKhoac-Xanh.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Áo khoát Áo khoát xanh ao_khoac"
+    },
+    {
+      "product_id": 4,
+      "name": "Áo khoát",
+      "description": "Áo khoát màu màu đen",
+      "price": 190000,
+      "stock_quantity": 11,
+      "category": "ao_khoac",
+      "url": "/images/AoKhoac-Den.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Áo khoát Áo khoát màu màu đen ao_khoac"
+    },
+    {
+      "product_id": 3,
+      "name": "Áo trắng",
+      "description": "size 37",
+      "price": 80000,
+      "stock_quantity": 20,
+      "category": "ao_len",
+      "url": "/images/Ao-Trang.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Áo trắng size 37 ao_len"
+    },
+    {
+      "product_id": 2,
+      "name": "Váy Hỡ Vai",
+      "description": "size 39",
+      "price": 299000,
+      "stock_quantity": 20,
+      "category": "dam_vay",
+      "url": "/images/VayNgan-Den.jpg",
+      "tags": [],
+      "material": "",
+      "style": "",
+      "searchableText": "Váy Hỡ Vai size 39 dam_vay"
+    }
+  ],
+  "productKnowledgeTemplate": {
+    "name": "Ten san pham",
+    "category": "Danh muc",
+    "description": "Mo ta ngan ve chat lieu, kieu dang, doi tuong phu hop",
+    "price": 0,
+    "tags": [
+      "tu khoa 1",
+      "tu khoa 2"
+    ],
+    "style": "casual / streetwear / basic / smart casual",
+    "material": "cotton / denim / linen"
+  },
+  "updatedAt": "2026-06-28T15:25:40.553Z"
+}
